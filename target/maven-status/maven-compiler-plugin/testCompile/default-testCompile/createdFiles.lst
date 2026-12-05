@@ -1,0 +1,6 @@
+model\TaskTest.class
+model\AppointmentTest.class
+model\ContactServiceTest.class
+model\AppointmentServiceTest.class
+model\ContactTest.class
+model\TaskServiceTest.class

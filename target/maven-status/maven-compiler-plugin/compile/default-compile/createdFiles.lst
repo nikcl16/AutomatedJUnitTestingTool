@@ -1,0 +1,6 @@
+model\Appointment.class
+model\Task.class
+model\ContactService.class
+model\TaskService.class
+model\AppointmentService.class
+model\Contact.class
