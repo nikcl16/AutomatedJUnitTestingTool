@@ -1,7 +1,7 @@
 # AutomatedJUnitTestingTool
 
 This application manages appointment records and demonstrates unit testing using JUnit 5 and the Pitest plugin.  Test cases validate appointment creation, updates, and data validation requirements.<br>
-Made by Nikki Buffington for the CS 499 Computer Science Capstone, Enhancement Two.
+Made by Nikki Buffington for the CS 499 Computer Science Capstone, Enhancement Two, viewable [here](https://nikcl16.github.io/).
 
 ## Enhancement Two Narrative: Algorithms and Data Structure
 
